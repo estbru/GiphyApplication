@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="eight">8dp</dimen>
+    <dimen name="sixteen">16dp</dimen>
+
+    <dimen name="gif_size">200dp</dimen>
+    <dimen name="gif_size_details">250dp</dimen>
+</resources>

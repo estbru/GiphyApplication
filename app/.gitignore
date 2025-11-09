@@ -1,0 +1,36 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio specific files
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Generated files
+.cxx/
+.externalNativeBuild/
+captures/
+outputs/
+*.hprof
+
+# APK and AAB files
+*.apk
+*.aab
+
+# Java class files
+*.class
+
+# Miscellaneous
+.DS_Store
+*.swp
+*.swo
+
+# Keystore files
+*.jks
+*.keystore

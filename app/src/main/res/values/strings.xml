@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Giphy Application</string>
+    <string name="gif_details_screen_title">GIF Details</string>
+    <string name="untitled">Untitled</string>
+    <string name="no_gif_data_available">No GIF data available</string>
+    <string name="search_textfield_label">Search GIFs</string>
+
+    <!-- Download -->
+    <string name="download_unknown">An error occurred during download.</string>
+    <string name="download_invalid_url">Invalid GIF URL.</string>
+    <string name="download_success">Download Successful!</string>
+    <string name="download_failed">Download Failed!</string>
+    <string name="downloading">Downloading...</string>
+    <string name="download_label">Download GIF</string>
+
+</resources>
